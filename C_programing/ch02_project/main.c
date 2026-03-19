@@ -1,16 +1,15 @@
-#include <stdio.h>
+int main(void) {
+    float height, weight, bmi;
+    float height_m;   
 
-int main(void)
-{
-  int x;
+    printf("당신의 키는 얼마입니까(단위 cm)");
+    scanf("%f", &height);
 
-  printf("변수 x의 크기: %d\n", (int)sizeof(x));
-  printf("char형의 크기: %d\n", (int)sizeof(char));
-  printf("int형의 크기: %d\n", (int)sizeof(int));
-  printf("short형의 크기: %d\n", (int)sizeof(short));
-  printf("long형의 크기: %d\n", (int)sizeof(long));
-  printf("float형의 크기: %d\n", (int)sizeof(float));
-  printf("double형의 크기: %d\n", (int)sizeof(double));
+    printf("당신 몸무게는 얼마입니까(단위 kg)");
+    scanf("%f", &weight);
 
+    height_m = height / 100.0;
+    bmi = weight / (height_m * height_m);
 
+    printf("당신의 BMI는 %.2f입니다.\n", bmi);
 }
