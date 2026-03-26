@@ -1,15 +1,16 @@
+#include <stdio.h>
 int main(void) {
     float height, weight, bmi;
     float height_m;   
 
-    printf("´ç½ÅÀÇ Å°´Â ¾ó¸¶ÀÔ´Ï±î(´ÜÀ§ cm)");
+    printf("ë‹¹ì‹ ì˜ í‚¤ëŠ” ì–¼ë§ˆì…ë‹ˆê¹Œ(ë‹¨ìœ„ cm)");
     scanf("%f", &height);
 
-    printf("´ç½Å ¸ö¹«°Ô´Â ¾ó¸¶ÀÔ´Ï±î(´ÜÀ§ kg)");
+    printf("ë‹¹ì‹  ëª¸ë¬´ê²ŒëŠ” ì–¼ë§ˆì…ë‹ˆê¹Œ(ë‹¨ìœ„ kg)");
     scanf("%f", &weight);
 
     height_m = height / 100.0;
     bmi = weight / (height_m * height_m);
 
-    printf("´ç½ÅÀÇ BMI´Â %.2fÀÔ´Ï´Ù.\n", bmi);
+    printf("ë‹¹ì‹ ì˜ BMIëŠ” %.2fì…ë‹ˆë‹¤.\n", bmi);
 }
