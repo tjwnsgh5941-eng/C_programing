@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Output files written by the C exercises
+/ch13_project/out*.raw
+/ch13_project/out.csv
+/ch13_project/scores_processed.csv
+/ch14_project/out.txt
